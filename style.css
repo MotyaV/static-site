@@ -1,0 +1,13 @@
+
+body { font-family: Arial, sans-serif;}
+header { background: #ff70e5; color: white; text-align: center; padding: 10px; }
+footer { background: #ff70e5; color: white; text-align: center; padding: 10px; }
+nav { background: #ef56f4; color: white; padding: 10px;}
+nav a { color: white; margin: 0 10px;}
+main { display: flex; }
+aside { width: 20%; background: #ff45e6; padding: 10px; }
+section { flex: 1; padding: 10px; }
+audio { width: 100%; margin-top: 10px; }
+img { max-width: 50%;}
+
+video { width: 30%; margin-top: 10px; }
